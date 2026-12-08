@@ -1,0 +1,11 @@
+{
+  "exp": 5,
+  "pre_decoder": "coverage",
+  "decoder": "coverage",
+  "epochs_run": 20,
+  "best_epoch": 9,
+  "best_val_bleu4": 1.6616221990582425,
+  "val_ce_at_best": 4.573484264801918,
+  "params_M": 7.66,
+  "hours": 13.64
+}

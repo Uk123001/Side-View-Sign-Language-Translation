@@ -1,0 +1,3 @@
+exp pre_decoder   decoder  params_M  train_clips  train_GFLOPs  val_clips  val_GFLOPs  test_clips  test_GFLOPs  total_GFLOPs  epochs_run  full_run_GFLOPs
+   2	bahdanau	multihead	7.79	31096	3157031.9	1737	44953.3	2349	62263.6	3264248.8	20	64101967.6
+
